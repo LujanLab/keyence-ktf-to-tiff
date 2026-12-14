@@ -203,7 +203,7 @@ def main():
         # Command-line mode, same options as ktf2tiff.py. No window.
         sys.exit(ktf2tiff.main(args[1:]))
     root = tk.Tk()
-    App(root, initial=args)  # paths dropped onto the exe pre-fill the list
+    App(root, initial=args)  # paths given as arguments pre-fill the list
     root.mainloop()
 
 
